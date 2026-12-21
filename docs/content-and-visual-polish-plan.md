@@ -30,6 +30,14 @@
 - If a public-site reference exists, remove only that reference and record the exact file and wording removed. Do not repeat the reserved label or abbreviation in this plan or in public-facing copy. Do not repeat the reserved label or abbreviation in this plan or in public-facing copy.
 - If no reference exists, make no code change for this task and record the zero-match result without reproducing the searched term.
 
+### Owner decisions recorded (2026-12-21)
+- Remove the entire unsupported networking/IT-support experience entry; no responsibilities or evidence are available to substantiate it. Do not recreate or paraphrase it elsewhere.
+- Keep the credential gallery; remove only duplicate certificate/event entries from the timeline. Remove the owner-rejected generic journey/networking milestones while preserving real education and verified experience.
+- Expected graduation year is 2027 (not 2028). The displayed GPA is approximate and unsupported by an official transcript; hide it until documentary evidence is supplied.
+- High-resolution certificate images are required; 200×133 thumbnails are unacceptable. A supplied refresh archive contains 16 WebP certificate page renders at up to 1500px on the long edge. Integrate them as full-resolution modal assets with legible zoom/open and download behavior after reviewing the required content-integrity protocol.
+- The two HP LIFE source images in that archive show completion dates 2026-02-01 (AI for Beginners) and 2026-02-17 (Introduction to Digital Business Skills). These exact dates are source-read and await owner confirmation before public copy is changed.
+- The owner states evidence for all three recommendations is available and will provide links. Do not alter testimonial text or publish a permission claim until the links and written permissions are reviewed.
+
 ### Task C2 — Project-card publication status
 - Keep real live domains only for NEXORA (`nexora-luxury.vercel.app`), AL-Azhar IT Hub (`al-azher-it-hub.vercel.app`), and the current portfolio domain (`abdullah-portfolio-redesign.vercel.app`).
 - Replace fabricated/internal-looking browser-address strings on non-live project cards with neutral localized text (e.g. “Project preview” / “معاينة المشروع”), or remove the address strip.
@@ -79,6 +87,13 @@
 - Do not document unverified commands, dependencies, or backend behavior.
 
 ## Gate 4 — Final verification and owner review
+
+### Expanded certificate QA
+- Verify all 16 certificate assets have source-consistent dimensions, no accidental cropping, and readable text at 100%/200% zoom.
+- Test each certificate card: opens the correct full-resolution asset, zoom/reflow behavior is usable, close returns focus, download fetches the intended high-resolution file, and Arabic/English labels remain correct.
+- Exercise keyboard-only interaction, touch/mobile interaction, broken-image handling, network failures, and modal Escape/focus behavior.
+- Run automated image inventory checks for missing files, duplicate paths, zero-byte assets, aspect-ratio anomalies, and mismatched card-to-certificate mappings.
+- Capture before/after samples of landscape and portrait certificates at desktop and mobile sizes. Do not call the derivatives original PDFs; retain the distinction between source PDF evidence and WebP display assets.
 
 1. Run `portfolio_audit.py`; required values: `overflowX=0`, `unnamed=0`, `brokenImgs=0`, and no genuine contrast failures. Manually assess gradient-button contrast.
 2. Run Lighthouse Mobile three times and report the median: Performance >= 85, Accessibility = 100, Best Practices >= 95, SEO = 100.
