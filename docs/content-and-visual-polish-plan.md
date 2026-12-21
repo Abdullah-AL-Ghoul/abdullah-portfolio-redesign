@@ -1,0 +1,95 @@
+# Content Integrity & Visual Polish — Execution Plan
+
+## Control record
+
+- Repository: `Abdullah-AL-Ghoul/abdullah-portfolio-redesign`
+- Base commit: `c698c00a676835278c2a1439874189fe1271dc48`
+- Work branch: `fix/content-and-visual-polish`
+- Scope: the independent portfolio repository only.
+- Production rule: never push or merge to `main`, never promote or deploy Production, and never change the production domain. Production promotion is blocked until Abdullah explicitly writes `نشر`.
+- Commit policy: one focused commit per implementation task. Do not squash unrelated tasks together.
+- Evidence policy: retain before/after screenshots, exact test commands, tool versions, measured results, and a concise change log for each task.
+- Content policy: read and follow `content_integrity_protocol.md` before modifying any public copy, dates, achievements, claims, testimonials, project descriptions, or skill claims. No inferred facts are publishable.
+
+## Gate 0 — Required inputs and baseline
+
+1. Read the complete `content_integrity_protocol.md`.
+2. Read and execute the supplied `portfolio_audit.py`; document its CLI, dependencies, and baseline output.
+3. Capture a baseline before making changes:
+   - full-page screenshots: dark/light × Arabic/English × 1440px/390px;
+   - light-hero screenshots at 1440px, 1920px, and 390px;
+   - browser console and network log;
+   - portfolio audit, Lighthouse Mobile (three runs; report median), and axe-core results.
+4. Verify the worktree/branch head is still based on the pinned base commit and that no unrelated edits are present.
+5. If the integrity protocol, audit script, or required original hero artwork is unavailable, record the blocker and do not improvise or replace it.
+
+## Gate 1 — Content and public-claim integrity
+
+### Task C1 — Network Security Hub reference audit
+- Search the entire repository for `network security hub` and standalone `NSH`, case-insensitively, including public HTML, metadata, JSON-LD, README, docs, and scripts.
+- If a public-site reference exists, remove only that reference and record the exact file and wording removed.
+- If no reference exists, make no code change for this task and record the zero-match result.
+
+### Task C2 — Project-card publication status
+- Keep real live domains only for NEXORA (`nexora-luxury.vercel.app`), AL-Azhar IT Hub (`al-azher-it-hub.vercel.app`), and the current portfolio domain (`abdullah-portfolio-redesign.vercel.app`).
+- Replace fabricated/internal-looking browser-address strings on non-live project cards with neutral localized text (e.g. “Project preview” / “معاينة المشروع”), or remove the address strip.
+- Do not introduce a new live URL or imply deployment where there is none.
+- Acceptance: repository-wide search for the six specified fictitious hostnames returns zero matches in the public content and metadata.
+
+### Task C3 — Skill evidence ledger and NEXORA stack
+- Inspect NEXORA `package.json` and implementation imports/routes before publishing technology claims.
+- Record each displayed skill in an evidence ledger: skill → repository/project → exact file or dependency path.
+- Confirmed from NEXORA evidence: Next.js (`next` dependency and App Router routes), TypeScript (TS configuration/development dependency and `.ts/.tsx` sources), Prisma (`prisma`, `@prisma/client`, and `lib/db.ts`), and Stripe (`stripe` dependency, checkout and webhook routes).
+- Add only verified technologies to the appropriate skills group; do not overstate versions or production status.
+- Hide Gemini API and OpenAI API pending a concrete project/repository/file path and Abdullah's explicit approval.
+- Do not delete other unverified skill tiles unilaterally. Put each unsupported tile in the owner-review report and wait for a decision before removal or retention.
+- Acceptance: every skill retained after owner review has a written evidence path; Gemini/OpenAI remain absent unless explicitly approved with evidence.
+
+## Gate 2 — Visual, assets, and frontend behavior
+
+### Task V1 — Light hero artwork
+- Inspect the current image dimensions, bytes, visual quality, and available source artwork.
+- Re-export only from the actual original source at WebP quality >= 80; target desktop 120–200 KB and a dedicated ~960px mobile variant <= 70 KB.
+- Use `image-set()` or `<picture>` for responsive delivery and add a bottom gradient mask that blends the image into the page.
+- If the genuine original is unavailable, stop this task and request it; do not upscale, reconstruct, or generate a substitute.
+- Acceptance screenshots: light hero at 1440px, 1920px, and 390px; no visible block artifacts; Mobile LCP <= 2.5s.
+
+### Task V2 — Quick Topic icons
+- Replace the three emoji-only symbols with consistent Lucide icons, matching the existing icon system.
+- Preserve all Arabic/English labels and topic values verbatim.
+- Acceptance: no emoji remain in `index.html`; all three controls remain keyboard accessible and functional.
+
+### Task V3 — Self-host fonts
+- Identify exact used font families and weights; source local WOFF2 files for Sora, Inter, Cairo, and JetBrains Mono.
+- Add `font-display: swap`; preload only the two fonts needed for the initial viewport.
+- Remove Google Fonts origins from `index.html`, CSP in `vercel.json`, and `sw.js` only where present.
+- Verify Arabic and English rendering and inspect actual network requests.
+- Acceptance: no external font requests; no external origins other than the permitted Supabase/Vercel services; CLS <= 0.05.
+
+## Gate 3 — Repository hygiene and documentation
+
+### Task D1 — Internal handoff/audit documentation
+- Delete `docs/design-agent-handoff.md`.
+- Remove preview URLs, share tokens, deployment identifiers, and stale deployment/branch claims from `docs/visual-redesign-audit.md` and `docs/portfolio-quality-review-2026-12-19.md`; delete a document only if it has no remaining useful, accurate content.
+- Do not delete historical QA lessons that remain accurate; label historical test evidence clearly.
+
+### Task D2 — Unused tier and README
+- Remove only confirmed-unused `tier.expert` dictionary entries after checking all references.
+- Update `README.md` for the current static portfolio: project description, local run instructions, and the actual `portfolio_audit.py` usage discovered from the supplied script.
+- Do not document unverified commands, dependencies, or backend behavior.
+
+## Gate 4 — Final verification and owner review
+
+1. Run `portfolio_audit.py`; required values: `overflowX=0`, `unnamed=0`, `brokenImgs=0`, and no genuine contrast failures. Manually assess gradient-button contrast.
+2. Run Lighthouse Mobile three times and report the median: Performance >= 85, Accessibility = 100, Best Practices >= 95, SEO = 100.
+3. Run axe-core: zero serious/critical violations.
+4. Capture the complete visual matrix: dark/light × Arabic/English × 1440px/390px; capture the light hero at 1440px/1920px/390px.
+5. Record third-party network requests; allowed external origins are limited to the explicitly permitted Supabase/Vercel services.
+6. Provide a final report with per-task commits, before/after screenshots, exact measurements (asset bytes, LCP, Lighthouse, axe, audit), the skill evidence ledger, unresolved facts, and owner decisions still required.
+7. Keep all work on `fix/content-and-visual-polish`. Preview may be used for review; no merge, `main` push, Production promotion, or Production deployment without Abdullah's exact authorization: `نشر`.
+
+## Owner decisions — separate review batches
+
+- Batch 1: networking experience and its evidence; timeline cleanup; graduation year/GPA/transcript; exact HP LIFE dates; testimonial source and written permissions.
+- Batch 2: 24-hour reply promise; Gemini/OpenAI evidence and approval; Playwright + axe GitHub Actions workflow and README badge; custom domain and domain email.
+- No change dependent on an owner decision may be published before that decision is received.
