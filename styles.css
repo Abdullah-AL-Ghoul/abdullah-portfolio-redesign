@@ -1247,8 +1247,13 @@ h1,h2,h3,h4 { margin:0; line-height:1.2; }
 .cert-modal-header { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.15rem 3rem .9rem 0; }
 .cert-modal-header h3 { font-size:1rem; }
 .cert-modal-org { margin:.25rem 0 0; color:var(--text-faint); font-size:.75rem; }
-.cert-modal-body { display:grid; place-items:center; min-height:200px; overflow:auto; border-radius:12px; background:rgba(0,0,0,.15); }
-.cert-modal-body img { width:100%; max-height:72vh; object-fit:contain; cursor:crosshair; }
+.cert-modal-actions { display:flex; align-items:center; justify-content:flex-end; gap:.5rem; flex-wrap:wrap; }
+.cert-modal-actions .btn { flex:0 0 auto; }
+.cert-modal-body { display:grid; place-items:center; min-height:200px; max-height:72vh; overflow:auto; overscroll-behavior:contain; border-radius:12px; background:rgba(0,0,0,.15); }
+.cert-modal-body img { width:100%; max-height:72vh; object-fit:contain; cursor:default; }
+.cert-modal-body.is-zoomed { display:block; }
+.cert-modal-body.is-zoomed img { display:block; width:auto; max-width:none; max-height:none; height:auto; object-fit:initial; margin:0; }
+#cert-modal-zoom:disabled { opacity:.55; cursor:not-allowed; }
 .cert-modal-fallback { padding:2rem; color:var(--text-dim); text-align:center; }
 .cert-modal-hint { color:var(--text-faint); font-size:.75rem; }
 .toast-notify {

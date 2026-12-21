@@ -368,6 +368,8 @@
       'certs.title': 'Verified Credentials',
       'certs.view': 'View certificate',
       'certs.download': 'Download',
+      'certs.zoomActual': 'View at actual size',
+      'certs.zoomFit': 'Fit to window',
       'certs.noimage': 'Certificate preview is temporarily unavailable.',
       'certs.noimageHint': 'Check your connection and try again.',
       'certs.previewOnly': 'Preview image only. The original high-resolution certificate file is not available in this build.',
@@ -814,6 +816,8 @@
       'certs.title': 'شهادات موثقة',
       'certs.view': 'عرض الشهادة',
       'certs.download': 'تحميل',
+      'certs.zoomActual': 'عرض بالحجم الأصلي',
+      'certs.zoomFit': 'ملاءمة للنافذة',
       'certs.noimage': 'معاينة الشهادة غير متاحة حاليًا.',
       'certs.noimageHint': 'تحقق من الاتصال ثم حاول مجددًا.',
       'certs.previewOnly': 'هذه صورة معاينة مصغّرة فقط؛ ملف الشهادة الأصلي عالي الدقة غير متوفر في هذه النسخة.',
@@ -2140,8 +2144,38 @@
     const titleEl = $('#cert-modal-title');
     const orgEl = $('#cert-modal-org');
     const dlBtn = $('#cert-modal-download');
+    const zoomBtn = $('#cert-modal-zoom');
+    const zoomLabel = $('#cert-modal-zoom-label');
+    const modalBody = modal.querySelector('.cert-modal-body');
+    let isZoomed = false;
     let lastFocused = null;
     let removeTrap = null;
+
+    function setZoomed(zoomed) {
+      isZoomed = Boolean(zoomed);
+      if (modalBody) modalBody.classList.toggle('is-zoomed', isZoomed);
+      if (zoomBtn) {
+        const dict = i18n[state.lang];
+        const label = dict[isZoomed ? 'certs.zoomFit' : 'certs.zoomActual'] ||
+          (isZoomed ? 'Fit to window' : 'View at actual size');
+        zoomBtn.setAttribute('aria-label', label);
+        zoomBtn.title = label;
+        zoomBtn.setAttribute('aria-pressed', String(isZoomed));
+        if (zoomLabel) zoomLabel.textContent = label;
+      }
+    }
+
+    if (zoomBtn) {
+      zoomBtn.disabled = true;
+      zoomBtn.addEventListener('click', () => {
+        if (zoomBtn.disabled) return;
+        setZoomed(!isZoomed);
+        if (modalBody) {
+          modalBody.scrollTop = 0;
+          modalBody.scrollLeft = 0;
+        }
+      });
+    }
     function setupCredentialPreviewFallbacks() {
       document.querySelectorAll('.credential-preview-image').forEach((image) => {
         image.addEventListener('error', () => {
@@ -2166,6 +2200,8 @@
       titleEl.textContent = localizedPreviewTitle || (localized && localized.title) || title || 'Certificate';
       orgEl.textContent = (localized && localized.org) || org || '';
       const isPreviewOnly = previewOnly === true;
+      setZoomed(false);
+      if (zoomBtn) zoomBtn.disabled = true;
       const previewNote = $('#cert-modal-preview-note');
       if (previewNote) previewNote.hidden = !isPreviewOnly;
       if (isPreviewOnly) {
@@ -2203,11 +2239,15 @@
         img.style.display = '';
         fallback.hidden = true;
         fallback.style.display = 'none';
+        if (zoomBtn) zoomBtn.disabled = !(intrinsicWidth > 0 && intrinsicHeight > 0);
+        setZoomed(false);
       };
       img.onerror = () => {
         img.style.display = 'none';
         fallback.hidden = false;
         fallback.style.display = '';
+        if (zoomBtn) zoomBtn.disabled = true;
+        setZoomed(false);
         if (isPreviewOnly) dlBtn.style.display = 'none';
       };
       img.src = src;

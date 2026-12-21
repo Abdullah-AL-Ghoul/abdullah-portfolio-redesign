@@ -1357,10 +1357,15 @@
           <h3 id="cert-modal-title">Certificate</h3>
           <p id="cert-modal-org" class="cert-modal-org"></p>
         </div>
-        <a class="btn btn-sm btn-outline" id="cert-modal-download" download>
-          <i data-lucide="download"></i> <span data-i18n="certs.download">Download</span>
-        </a>
-        <a class="btn btn-sm btn-outline" id="cert-modal-verify" href="#" target="_blank" rel="noopener noreferrer" hidden><i data-lucide="badge-check"></i> <span data-i18n="certs.verify">Verify online</span></a>
+        <div class="cert-modal-actions">
+          <button type="button" class="btn btn-sm btn-outline" id="cert-modal-zoom" aria-label="View at actual size" data-i18n-aria="certs.zoomActual" aria-pressed="false" disabled>
+            <span id="cert-modal-zoom-label" data-i18n="certs.zoomActual">View at actual size</span>
+          </button>
+          <a class="btn btn-sm btn-outline" id="cert-modal-download" download>
+            <i data-lucide="download" aria-hidden="true"></i> <span data-i18n="certs.download">Download</span>
+          </a>
+          <a class="btn btn-sm btn-outline" id="cert-modal-verify" href="#" target="_blank" rel="noopener noreferrer" hidden><i data-lucide="badge-check" aria-hidden="true"></i> <span data-i18n="certs.verify">Verify online</span></a>
+        </div>
       </div>
       <div class="cert-modal-body">
         <img id="cert-modal-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Certificate preview" width="1200" height="900" loading="eager" decoding="async" />
