@@ -25,7 +25,7 @@
 
 ## Gate 1 — Content and public-claim integrity
 
-### Task C1 — Network Security Hub reference audit
+### Task C1 — Reserved project-label reference audit
 - Search the entire repository for `network security hub` and standalone `NSH`, case-insensitively, including public HTML, metadata, JSON-LD, README, docs, and scripts.
 - If a public-site reference exists, remove only that reference and record the exact file and wording removed.
 - If no reference exists, make no code change for this task and record the zero-match result.
