@@ -2519,7 +2519,7 @@
         architecture: 'Vanilla web stack (HTML5/CSS3/ES6+), CSS variable design tokens, client-side semantic i18n engine, and automated accessibility test gates.',
         tech: ['HTML5', 'CSS3', 'JavaScript', 'i18n', 'RTL', 'PWA'],
         links: [
-          { id: 'live', icon: 'external-link', label: 'Live Site', href: 'https://abdullah-portfolio26.vercel.app/' }
+          { id: 'live', icon: 'external-link', label: 'Live Site', href: 'https://abdullah-portfolio-redesign.vercel.app/' }
         ]
       },
       p2: {
@@ -2613,7 +2613,7 @@
         architecture: 'بنية ويب نقية (HTML5/CSS3/ES6+) بدون مكتبات ثقيلة، مع نظام متغيرات CSS وتدقيق آلي لمعايير إمكانية الوصول وسرعة التحميل.',
         tech: ['HTML5', 'CSS3', 'JavaScript', 'i18n', 'RTL', 'PWA'],
         links: [
-          { id: 'live', icon: 'external-link', label: 'الموقع مباشر', href: 'https://abdullah-portfolio26.vercel.app/' }
+          { id: 'live', icon: 'external-link', label: 'الموقع مباشر', href: 'https://abdullah-portfolio-redesign.vercel.app/' }
         ]
       },
       p2: {
