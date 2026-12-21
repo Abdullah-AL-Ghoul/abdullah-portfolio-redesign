@@ -27,7 +27,7 @@
 
 ### Task C1 — Reserved project-label reference audit
 - Search the entire repository case-insensitively for the reserved project label and its standalone abbreviation, including public HTML, metadata, JSON-LD, README, docs, and scripts.
-- If a public-site reference exists, remove only that reference and record the exact file and wording removed. Do not repeat the reserved label or abbreviation in this plan or in public-facing copy. Do not repeat the reserved label or abbreviation in this plan or in public-facing copy.
+- If a public-site reference exists, remove only that reference and record the exact file and wording removed. Do not repeat the reserved label or abbreviation in this plan or in public-facing copy.
 - If no reference exists, make no code change for this task and record the zero-match result without reproducing the searched term.
 
 ### Owner decisions recorded (2026-12-21)
@@ -44,7 +44,14 @@
 - Do not introduce a new live URL or imply deployment where there is none.
 - Acceptance: repository-wide search for each of the six synthetic/internal-looking hostname strings supplied in the task returns zero matches in public content and metadata. Do not repeat those strings in documentation.
 
-### Task C3 — Skill evidence ledger and NEXORA stack
+### Task C3 — Timeline and education corrections
+- Remove the unsupported Networking & IT Support experience section completely, including its bilingual dictionary entries and any timeline/chart dependencies. Do not replace it with a rewritten claim.
+- Remove duplicate certificate/event entries from the timeline while keeping the certificates in the dedicated certificate gallery.
+- Remove the generic journey/networking timeline milestones explicitly rejected by the owner; preserve verified education and actual experience only.
+- Change expected graduation year to 2027 in all public copy, structured metadata, and relevant translations where it is currently shown as 2028.
+- Remove the approximate GPA from all public sections and structured metadata until an official record is provided. Do not substitute a rounded or estimated value.
+
+### Task C4 — Skill evidence ledger and NEXORA stack
 - Inspect NEXORA `package.json` and implementation imports/routes before publishing technology claims.
 - Record each displayed skill in an evidence ledger: skill → repository/project → exact file or dependency path.
 - Confirmed from NEXORA evidence: Next.js (`next` dependency and App Router routes), TypeScript (TS configuration/development dependency and `.ts/.tsx` sources), Prisma (`prisma`, `@prisma/client`, and `lib/db.ts`), and Stripe (`stripe` dependency, checkout and webhook routes).
@@ -103,8 +110,16 @@
 6. Provide a final report with per-task commits, before/after screenshots, exact measurements (asset bytes, LCP, Lighthouse, axe, audit), the skill evidence ledger, unresolved facts, and owner decisions still required.
 7. Keep all work on `fix/content-and-visual-polish`. Preview may be used for review; no merge, `main` push, Production promotion, or Production deployment without Abdullah's exact authorization: `نشر`.
 
-## Owner decisions — separate review batches
+## Owner decisions — status
 
-- Batch 1: networking experience and its evidence; timeline cleanup; graduation year/GPA/transcript; exact HP LIFE dates; testimonial source and written permissions.
-- Batch 2: 24-hour reply promise; Gemini/OpenAI evidence and approval; Playwright + axe GitHub Actions workflow and README badge; custom domain and domain email.
-- No change dependent on an owner decision may be published before that decision is received.
+### Confirmed / applied to the plan
+- Networking & IT Support experience: remove the unsupported entry; do not recreate it.
+- Timeline: remove duplicate credential events and generic journey/networking milestones; keep all credentials in the dedicated gallery.
+- Education: expected graduation year is 2027; hide the approximate GPA pending documentary proof.
+- Certificate quality: use the supplied 16 source-mapped WebP page renders (up to 1500px long edge), with readable full-size viewing and download behavior.
+
+### Still awaiting owner input
+- Confirm the four source-read HP LIFE dates before those dates are changed in public copy.
+- Provide source links and written permission evidence for the three testimonials.
+- Batch 2: decide whether to remove the “Replies within 24 hours” promise; whether to supply evidence and approve Gemini/OpenAI API skill labels; whether to add Playwright + axe to GitHub Actions and a README badge; and whether to acquire a custom domain/domain email.
+- No change dependent on a pending owner decision may be published before that decision is received.
