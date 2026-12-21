@@ -17,7 +17,7 @@
 | Python | LinkedIn MCP Server | `pyproject.toml`, `linkedin_mcp_server/__main__.py` | Verified Python project and source package. |
 | Node.js | NEXORA | `package.json` scripts, Next.js server routes under `app/api/` | Supported by the Node-based Next.js application; do not claim a specific Node version unless separately pinned by project configuration. |
 | REST APIs | NEXORA | `app/api/checkout/route.ts`, `app/api/webhooks/stripe/route.ts` | Verified server API route implementations. |
-| Supabase | AL-Azhar IT Hub / FlowCRM | `package.json`, `src/lib/supabase/*`, `supabase/functions/` | Verified client/server integration paths. |
+| Supabase | AL-Azhar IT Hub / FlowCRM | `package.json`, `src/services/supabase.js`, `supabase/functions/` | Verified client/server integration paths. |
 | PostgreSQL | NEXORA | `prisma/schema.prisma` datasource provider, `package.json` dependencies `pg` and `@prisma/adapter-pg` | Verified database/driver configuration. |
 | Prisma | NEXORA | `package.json`, `prisma/schema.prisma`, `lib/db.ts` | Verified ORM dependency, schema, and client setup. |
 | Stripe | NEXORA | `package.json`, `app/api/checkout/route.ts`, `app/api/webhooks/stripe/route.ts` | Verified SDK dependency and checkout/webhook routes. |
