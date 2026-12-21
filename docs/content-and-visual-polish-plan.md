@@ -27,8 +27,8 @@
 
 ### Task C1 — Reserved project-label reference audit
 - Search the entire repository for `network security hub` and standalone `NSH`, case-insensitively, including public HTML, metadata, JSON-LD, README, docs, and scripts.
-- If a public-site reference exists, remove only that reference and record the exact file and wording removed.
-- If no reference exists, make no code change for this task and record the zero-match result.
+- If a public-site reference exists, remove only that reference and record the exact file and wording removed. Do not repeat the reserved label or abbreviation in this plan or in public-facing copy.
+- If no reference exists, make no code change for this task and record the zero-match result without reproducing the searched term.
 
 ### Task C2 — Project-card publication status
 - Keep real live domains only for NEXORA (`nexora-luxury.vercel.app`), AL-Azhar IT Hub (`al-azher-it-hub.vercel.app`), and the current portfolio domain (`abdullah-portfolio-redesign.vercel.app`).
