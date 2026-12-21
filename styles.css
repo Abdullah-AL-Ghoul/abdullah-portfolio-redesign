@@ -1048,6 +1048,8 @@ h1,h2,h3,h4 { margin:0; line-height:1.2; }
   cursor:pointer;
 }
 .topic-chip:hover { color:var(--text); border-color:var(--accent); }
+.topic-chip i { display:inline-flex; align-items:center; vertical-align:middle; }
+.topic-chip .lucide { width:14px; height:14px; flex:none; vertical-align:middle; }
 .contact-form button[type="submit"] { align-self:flex-start; min-width:170px; }
 .form-note { min-height:1.2em; margin:0; color:var(--text-dim); font-size:.78rem; }
 .hp-field { position:absolute !important; width:1px !important; height:1px !important; overflow:hidden !important; clip:rect(0,0,0,0) !important; white-space:nowrap !important; }
