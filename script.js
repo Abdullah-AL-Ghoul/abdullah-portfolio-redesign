@@ -379,14 +379,14 @@
       'exp.gm': 'Front-End Development Trainee · Gaza Municipality',
       'exp.gmper': 'July 2026 – 15 October 2026',
 
-      'exp.m1': '2026 · NVIDIA AI Certification',
-      'exp.m1sub': 'Generative AI · NVIDIA Academy',
-'exp.m1b': '2026 · OpenAI & Anthropic AI Tracks',
-'exp.m1bsub': 'AI Foundations · Claude 101 · Claude Code 101 · Claude Code in Action',
-      'exp.m2': '2026 · ICDL Certification',
-      'exp.m2sub': 'Edraak · Word, Excel, Internet Security',
-      'exp.m3': '2024 · Networking Projects',
-      'exp.m3sub': 'VLAN, DHCP/NAT segments',
+      
+      
+
+
+      
+      
+      
+      
       'exp.m4': 'B.Sc. Computer Science',
       'exp.m4sub': 'Al-Azhar University · 2023–2027 (Expected)',
 
@@ -825,14 +825,14 @@
       'exp.gm': 'متدرب تطوير واجهات أمامية · بلدية غزة',
       'exp.gmper': 'يوليو 2026 – 15 أكتوبر 2026',
 
-      'exp.m1': '2026 · شهادة NVIDIA في الذكاء الاصطناعي',
-      'exp.m1sub': 'الذكاء الاصطناعي التوليدي · NVIDIA Academy',
-'exp.m1b': '2026 · مسارات OpenAI و Anthropic للذكاء الاصطناعي',
-'exp.m1bsub': 'أساسيات الذكاء الاصطناعي · Claude 101 · Claude Code 101 · Claude Code in Action',
-      'exp.m2': '2026 · شهادة ICDL',
-      'exp.m2sub': 'Edraak · Word, Excel, أمن الإنترنت',
-      'exp.m3': '2024 · مشاريع الشبكات',
-      'exp.m3sub': 'VLAN, DHCP/NAT segments',
+      
+      
+
+
+      
+      
+      
+      
       'exp.m4': 'بكالوريوس علوم الحاسوب',
       'exp.m4sub': 'جامعة الأزهر · 2023–2027 (متوقع)',
 
@@ -2855,107 +2855,23 @@
    */
   const MILESTONES = {
     en: {
-      m1: {
-        title: '2026 · NVIDIA AI Certification',
-        date: 'Generative AI · NVIDIA Academy',
-        points: [
-          'Completed the "AI for All: From Basics to GenAI Practice" track from NVIDIA Academy.',
-          'Learned the fundamentals of generative AI, model workflows, and practical prompting.',
-          'Hands-on practice with real GenAI tooling and use-case design.'
-        ],
-        link: { label: 'View certificate', href: 'assets/certs/nvidia-ai.jpg' }
-      },
-      m1b: {
-        title: '2026 · OpenAI & Anthropic AI Tracks',
-        date: 'AI Foundations · Claude 101 · Claude Code 101 · Claude Code in Action',
-        points: [
-          'Completed OpenAI Academy\'s AI Foundations curriculum.',
-          'Finished Anthropic\'s Claude 101: safe, effective assistant design and prompt engineering.',
-          'Completed Claude Code 101: introduction to using Claude for coding tasks.',
-          'Completed Claude Code in Action: hands-on practical coding projects with Claude.'
-        ],
-        link: { label: 'View certificate', href: 'assets/certs/openai-ai-foundations.jpg' }
-      },
-      m2: {
-        title: '2026 · ICDL Certification',
-        date: 'Edraak · Word, Excel, Internet Security',
-        points: [
-          'Earned ICDL Base certification through Edraak.',
-          'Proficiency in Word, Excel, and internet security fundamentals.',
-          'Solid baseline in digital office and online-safety skills.'
-        ],
-        link: { label: 'View certificate', href: 'assets/certs/icdl.jpg' }
-      },
-      m3: {
-        title: '2024 · Networking Projects',
-        date: 'VLAN, DHCP/NAT segments',
-        points: [
-          'Designed segmented LAN topologies with VLANs and subnetting.',
-          'Configured DHCP, DNS, and NAT across multiple segments.',
-          'Documented addressing plans and routing logic for each network.'
-        ],
-        link: null
-      },
       m4: {
-        title: '2023 · CS Journey Begins',
-        date: 'Al-Azhar University',
+        title: 'B.Sc. Computer Science',
+        date: 'Al-Azhar University · 2023–2027 (Expected)',
         points: [
-          'Started the B.Sc. in Computer Science at Al-Azhar University.',
-          'Built fundamentals in programming (C, Java), math, and problem solving.',
-          'Kicked off the habit of continuous self-learning that still drives me today.'
+          'Pursuing a B.Sc. in Computer Science at Al-Azhar University.',
+          'Expected graduation year: 2027.'
         ],
         link: null
       }
     },
     ar: {
-      m1: {
-        title: '2026 · شهادة NVIDIA في الذكاء الاصطناعي',
-        date: 'الذكاء الاصطناعي التوليدي · NVIDIA Academy',
-        points: [
-          'أكملت مسار "AI for All: From Basics to GenAI Practice" من أكاديمية NVIDIA.',
-          'تعلمت أساسيات الذكاء الاصطناعي التوليدي وأدوات النماذج والـ Prompting العملي.',
-          'تطبيق عملي مع أدوات GenAI حقيقية وتصميم حالات استخدام.'
-        ],
-        link: { label: 'عرض الشهادة', href: 'assets/certs/nvidia-ai.jpg' }
-      },
-      m1b: {
-        title: '2026 · مسارات OpenAI و Anthropic للذكاء الاصطناعي',
-        date: 'AI Foundations · Claude 101 · Claude Code 101 · Claude Code in Action',
-        points: [
-          'أكملت منهاج AI Foundations من أكاديمية OpenAI.',
-          'أنهيت Claude 101 من Anthropic: تصميم مساعدين آمنين وهندسة الأوامر.',
-          'أنهيت Claude Code 101: مقدمة لاستخدام Claude في مهام البرمجة.',
-          'أنهيت Claude Code in Action: مشاريع برمجية عملية مع Claude.'
-        ],
-        link: { label: 'عرض الشهادة', href: 'assets/certs/openai-ai-foundations.jpg' }
-      },
-      m2: {
-        title: '2026 · شهادة ICDL',
-        date: 'Edraak · Word, Excel, أمن الإنترنت',
-        points: [
-          'حصلت على شهادة ICDL الأساسية عبر إدراك.',
-          'إتقان Word وExcel وأساسيات أمن الإنترنت.',
-          'قاعدة رقمية متينة في مهارات المكاتب والسلامة عبر الإنترنت.'
-        ],
-        link: { label: 'عرض الشهادة', href: 'assets/certs/icdl.jpg' }
-      },
-      m3: {
-        title: '2024 · مشاريع الشبكات',
-        date: 'VLAN, DHCP/NAT segments',
-        points: [
-          'صممت شبكات LAN مقسّمة باستخدام VLAN والعنونة الفرعية.',
-          'أعددت DHCP وDNS وNAT عبر مقاطع متعددة.',
-          'وثقت خطط العنونة ومنطق التوجيه لكل شبكة.'
-        ],
-        link: null
-      },
       m4: {
-        title: '2023 · بداية رحلة علوم الحاسوب',
-        date: 'جامعة الأزهر',
+        title: 'بكالوريوس علوم الحاسوب',
+        date: 'جامعة الأزهر · 2023–2027 (متوقع)',
         points: [
-          'بدأت بكالوريوس علوم الحاسوب في جامعة الأزهر.',
-          'بنيت أساسات البرمجة (C, Java) والرياضيات وحل المشكلات.',
-          'أطلقت عادة التعلم الذاتي المستمر التي تقودني حتى اليوم.'
+          'أدرس بكالوريوس علوم الحاسوب في جامعة الأزهر.',
+          'سنة التخرج المتوقعة: 2027.'
         ],
         link: null
       }
