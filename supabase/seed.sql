@@ -49,7 +49,7 @@ insert into public.about_profile (id, data) values (1, '{
     {"en": "Critical Thinking", "ar": "التفكير النقدي"},
     {"en": "Public Speaking", "ar": "التحدث أمام الجمهور"}
   ],
-  "education": {"degree": {"en": "B.Sc. Computer Science · Al-Azhar University", "ar": "بكالوريوس علوم الحاسوب · جامعة الأزهر"}, "period": {"en": "2023–2028 · Expected", "ar": "2023–2028 · متوقع"}},
+  "education": {"degree": {"en": "B.Sc. Computer Science · Al-Azhar University", "ar": "بكالوريوس علوم الحاسوب · جامعة الأزهر"}, "period": {"en": "2023–2027 · Expected", "ar": "2023–2027 · متوقع"}},
   "location": {"en": "Gaza, Palestine", "ar": "غزة، فلسطين"},
   "languages": [
     {"en": "Arabic — Native", "ar": "العربية — لغة أم"},
