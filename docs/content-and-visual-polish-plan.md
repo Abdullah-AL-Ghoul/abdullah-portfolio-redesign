@@ -34,7 +34,7 @@
 - Keep real live domains only for NEXORA (`nexora-luxury.vercel.app`), AL-Azhar IT Hub (`al-azher-it-hub.vercel.app`), and the current portfolio domain (`abdullah-portfolio-redesign.vercel.app`).
 - Replace fabricated/internal-looking browser-address strings on non-live project cards with neutral localized text (e.g. “Project preview” / “معاينة المشروع”), or remove the address strip.
 - Do not introduce a new live URL or imply deployment where there is none.
-- Acceptance: repository-wide search for the six specified fictitious hostnames returns zero matches in the public content and metadata.
+- Acceptance: repository-wide search for each of the six synthetic/internal-looking hostname strings supplied in the task returns zero matches in public content and metadata. Do not repeat those strings in documentation.
 
 ### Task C3 — Skill evidence ledger and NEXORA stack
 - Inspect NEXORA `package.json` and implementation imports/routes before publishing technology claims.
