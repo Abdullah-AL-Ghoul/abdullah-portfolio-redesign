@@ -1,0 +1,34 @@
+# Local environment / secrets (never commit real keys)
+.env
+.env.*
+!.env.example
+
+# Vercel local linkage and per-machine env pulls
+.vercel/
+
+# Dependencies / build output
+node_modules/
+admin/dist/
+
+# Admin dashboard is a separate Vercel project — not part of the public site repo
+admin/
+
+# Local tooling, plans, reports and test artifacts (kept on disk, not published)
+.zcode/
+.agents/
+.claude/
+docs/
+tests/
+gui-test-screenshots/
+*.log
+
+# Dev-only root files (not part of the deployed site)
+REPORT.md
+DEPLOYMENT.md
+skills-lock.json
+package.json
+package-lock.json
+
+# OS noise
+.DS_Store
+Thumbs.db
