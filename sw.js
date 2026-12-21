@@ -5,7 +5,7 @@
    for navigations (fresh HTML wins when online).
    ============================================ */
 
-const CACHE = 'abdullah-portfolio-v40';
+const CACHE = 'abdullah-portfolio-v41';
 const MAX_CACHE_ITEMS = 60;
 
 // Core shell — cached at install time for offline first paint.
@@ -24,6 +24,23 @@ const CORE = [
   './assets/profile-600.jpg',
   './assets/hero-forest-1920.webp',
   './assets/hero-forest-960.webp',
+  './assets/fonts/sora-latin-400-normal.woff2',
+  './assets/fonts/sora-latin-500-normal.woff2',
+  './assets/fonts/sora-latin-600-normal.woff2',
+  './assets/fonts/sora-latin-700-normal.woff2',
+  './assets/fonts/sora-latin-800-normal.woff2',
+  './assets/fonts/inter-latin-400-normal.woff2',
+  './assets/fonts/inter-latin-500-normal.woff2',
+  './assets/fonts/inter-latin-600-normal.woff2',
+  './assets/fonts/inter-latin-700-normal.woff2',
+  './assets/fonts/inter-latin-800-normal.woff2',
+  './assets/fonts/cairo-arabic-400-normal.woff2',
+  './assets/fonts/cairo-arabic-500-normal.woff2',
+  './assets/fonts/cairo-arabic-600-normal.woff2',
+  './assets/fonts/cairo-arabic-700-normal.woff2',
+  './assets/fonts/cairo-arabic-800-normal.woff2',
+  './assets/fonts/jetbrains-mono-latin-400-normal.woff2',
+  './assets/fonts/jetbrains-mono-latin-600-normal.woff2',
   './assets/certs/previews/credential-00.webp',
   './assets/certs/previews/credential-01.webp',
   './assets/certs/previews/credential-02.webp',
@@ -120,22 +137,4 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Third-party CDN assets (fallback): stale-while-revalidate.
-  if (url.origin === 'https://unpkg.com') {
-    event.respondWith(
-      caches.match(request).then((hit) => {
-        const network = fetch(request).then((response) => {
-          if (response && response.ok) {
-            const copy = response.clone();
-            caches.open(CACHE).then((cache) => {
-              cache.put(request, copy);
-              trimCache(CACHE, MAX_CACHE_ITEMS);
-            });
-          }
-          return response;
-        }).catch(() => hit);
-        return hit || network;
-      })
-    );
-  }
 });
