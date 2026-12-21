@@ -35,7 +35,7 @@
 - Keep the credential gallery; remove only duplicate certificate/event entries from the timeline. Remove the owner-rejected generic journey/networking milestones while preserving real education and verified experience.
 - Expected graduation year is 2027 (not 2028). The displayed GPA is approximate and unsupported by an official transcript; hide it until documentary evidence is supplied.
 - High-resolution certificate images are required; 200×133 thumbnails are unacceptable. A supplied refresh archive contains 16 WebP certificate page renders at up to 1500px on the long edge. Integrate them as full-resolution modal assets with legible zoom/open and download behavior after reviewing the required content-integrity protocol.
-- The two HP LIFE source images in that archive show completion dates 2026-02-01 (AI for Beginners) and 2026-02-17 (Introduction to Digital Business Skills). These exact dates are source-read and await owner confirmation before public copy is changed.
+- Four HP LIFE certificate images were inspected directly. Their printed dates are: Data Science — 2026-02-10; Critical Thinking in the Age of AI — 2026-02-11; Artificial Intelligence for Beginners — 2026-02-01; Introduction to Digital Business Skills — 2026-02-17. The first two are existing repository JPGs; the latter two are high-resolution WebP renders in the supplied refresh archive. These exact dates are source-read and await owner confirmation before public copy is changed.
 - The owner states evidence for all three recommendations is available and will provide links. Do not alter testimonial text or publish a permission claim until the links and written permissions are reviewed.
 
 ### Task C2 — Project-card publication status
