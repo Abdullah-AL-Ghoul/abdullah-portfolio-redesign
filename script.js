@@ -380,6 +380,9 @@
       'exp.milestone': 'Milestones',
       'exp.gm': 'Front-End Development Trainee · Gaza Municipality',
       'exp.gmper': 'July 2026 – 15 October 2026',
+      'exp.avatar': 'Professional Training · Avatar Information Technology',
+      'exp.avatarper': '26 July – 10 October 2026 · 90 training hours',
+      'exp.avatarDesc': 'Three structured programs covering LinkedIn visibility, AI-powered productivity and workflows, and freelancing and remote-work readiness.',
 
       
       
@@ -828,6 +831,9 @@
       'exp.milestone': 'الإنجازات',
       'exp.gm': 'متدرب تطوير واجهات أمامية · بلدية غزة',
       'exp.gmper': 'يوليو 2026 – 15 أكتوبر 2026',
+      'exp.avatar': 'تدريب مهني · Avatar Information Technology',
+      'exp.avatarper': '26 يوليو – 10 أكتوبر 2026 · 90 ساعة تدريبية',
+      'exp.avatarDesc': 'ثلاثة برامج تدريبية تناولت الظهور المهني على LinkedIn، والإنتاجية وسير العمل المدعوم بالذكاء الاصطناعي، والعمل الحر والاستعداد للعمل عن بُعد.',
 
       
       
