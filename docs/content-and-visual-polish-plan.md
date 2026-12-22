@@ -33,10 +33,10 @@
 ### Owner decisions recorded (2026-12-21)
 - Remove the entire unsupported networking/IT-support experience entry; no responsibilities or evidence are available to substantiate it. Do not recreate or paraphrase it elsewhere.
 - Keep the credential gallery; remove only duplicate certificate/event entries from the timeline. Remove the owner-rejected generic journey/networking milestones while preserving real education and verified experience.
+- Keep the three existing recommendations published exactly as approved. Preserve each quote, author name, title, and existing language version verbatim; do not edit, shorten, retitle, or further translate without specific owner approval.
 - Expected graduation year is 2027 (not 2028). The displayed GPA is approximate and unsupported by an official transcript; hide it until documentary evidence is supplied.
 - High-resolution certificate images are required; 200×133 thumbnails are unacceptable. A supplied refresh archive contains 16 WebP certificate page renders at up to 1500px on the long edge. Integrate them as full-resolution modal assets with legible zoom/open and download behavior after reviewing the required content-integrity protocol.
 - Four HP LIFE certificate images were inspected directly. Their printed dates are: Data Science — 2026-02-10; Critical Thinking in the Age of AI — 2026-02-11; Artificial Intelligence for Beginners — 2026-02-01; Introduction to Digital Business Skills — 2026-02-17. The first two are existing repository JPGs; the latter two are high-resolution WebP renders in the supplied refresh archive. These exact dates are source-read and await owner confirmation before public copy is changed.
-- The owner states evidence for all three recommendations is available and will provide links. Do not alter testimonial text or publish a permission claim until the links and written permissions are reviewed.
 
 ### Task C2 — Project-card publication status
 - Keep real live domains only for NEXORA (`nexora-luxury.vercel.app`), AL-Azhar IT Hub (`al-azher-it-hub.vercel.app`), and the current portfolio domain (`abdullah-portfolio-redesign.vercel.app`).
@@ -120,7 +120,6 @@
 
 ### Still awaiting owner input
 - Confirm the four source-read HP LIFE dates before those dates are changed in public copy.
-- Provide source links and written permission evidence for the three testimonials.
 - Batch 2: decide whether to remove the “Replies within 24 hours” promise; whether to supply evidence and approve Gemini/OpenAI API skill labels; whether to add Playwright + axe to GitHub Actions and a README badge; and whether to acquire a custom domain/domain email.
 - No change dependent on a pending owner decision may be published before that decision is received.
 
@@ -131,7 +130,7 @@
 
 - Updated the independent Preview branch only; `main` and the earlier portfolio repository were not modified.
 - Removed owner-rejected content from the visible timeline/profile data, changed the expected graduation year to 2027, and hid the unsupported approximate GPA.
-- Aligned the public professional positioning with the owner's latest direction: Front-End Developer / Computer Science Student, with AI Engineering explicitly presented as learning. Full-stack wording remains only where it describes a specific project such as NEXORA, not the owner's current professional title.
+- Updated the professional title to `Front-End Developer & AI Automation Builder` (Arabic: `مطوّر واجهات أمامية وأبني حلول أتمتة بالذكاء الاصطناعي`) across the hero profile card, document title, meta/OG/Twitter fields, JSON-LD, and bilingual translations. The student label remains in About; expected graduation stays 2027 in Education.
 - Removed the synthetic project browser-host labels from the visible project cards and replaced Quick Topic emoji with Lucide icons.
 - Added local WOFF2 files for Sora, Inter, Cairo, and JetBrains Mono, with OFL license files; enabled `font-display: swap`, preloaded the two critical heading fonts, removed Google Fonts links, narrowed font CSP to `self`, and added local fonts to the service-worker cache.
 - Added an accessible certificate image zoom/fit toggle with Arabic and English labels, `aria-pressed`, reset-on-open, disabled state on failed image loads, Escape close, and focus restoration.
@@ -154,7 +153,6 @@
 - The genuine original hero artwork is not present in the available working files. V1 remains BLOCKED; no upscale, generated replacement, or substitute was used.
 - The Google AI Professional Certificate top-level card currently points to a 360×240 image. Other top-level certificate images are at least 848px on their long edge. The supplied 16 high-resolution WebP files are source-mapped course credential renders, not a replacement for the Google AI Professional Certificate. Request its matching high-resolution original/PDF before changing that card.
 - Four HP LIFE dates remain source-read but await owner confirmation before changing public copy.
-- Recommendation source links and written publication permissions are still awaited.
 - `portfolio_audit.py`, Lighthouse three-run median, axe-core, full mobile screenshot matrix, 390px overflow, and real-device network inspection remain NOT RUN.
 - Production promotion remains prohibited until the owner explicitly writes `نشر`.
 
