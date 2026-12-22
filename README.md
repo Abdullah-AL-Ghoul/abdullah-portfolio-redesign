@@ -44,11 +44,22 @@ This repository is linked to its own Vercel project, separate from the previous 
 
 No custom domain is configured in this repository's deployment setup.
 
-## Validation status
+## Static audit
 
-The site is static and requires no build command or package installation for local preview. This repository currently does not include a `portfolio_audit.py` script or a maintained automated test runner. Do not assume that command exists or report an automated audit as passing until the required audit script and test tooling are supplied and executed.
+The repository includes a standard-library-only static audit. Run it from the repository root:
 
-The `content_integrity_protocol.md` referenced by the current execution plan is also not present in this repository snapshot. Public-facing factual copy changes remain subject to that protocol and the owner's source/approval requirements.
+```bash
+python scripts/portfolio_audit.py
+python scripts/portfolio_audit.py --format json
+```
+
+The optional `--root PATH` argument can point to a different checkout directory. The script checks selected HTML semantics, duplicate IDs, local references and asset paths, approved project browser labels, Google Fonts references, selected CSP directives, and basic public-content guardrails. It exits with code 1 when it finds failures and code 2 for an invalid root.
+
+This audit is a newly authored project tool, not a recovered or owner-supplied original. It is static analysis only: it does not measure horizontal overflow, execute interactions, inspect rendered contrast, run Lighthouse or axe-core, capture screenshots, or observe actual browser network traffic. Those checks must be completed separately in a browser.
+
+## Content integrity protocol
+
+The file at `docs/content_integrity_protocol.md` is a newly authored project-specific draft because no original file with that name was found in the repository or the owner's local project folder. It is marked pending owner review. It must not be treated as an accepted policy until the owner explicitly approves it. Public factual changes that require protocol approval remain blocked until that review is complete.
 
 ## Repository layout
 
@@ -59,5 +70,6 @@ The `content_integrity_protocol.md` referenced by the current execution plan is 
 | `cms.js`, `analytics.js` | Optional content integration and first-party analytics client |
 | `api/` | Vercel serverless endpoints |
 | `supabase/` | Database migrations and seed data for a separately configured backend |
-| `docs/` | Design notes, quality review, execution plan, and evidence ledger |
+| `docs/` | Design notes, quality review, execution plan, content-integrity protocol draft, and evidence ledger |
+| `scripts/portfolio_audit.py` | Standard-library static portfolio source and asset audit |
 | `sw.js`, `manifest.webmanifest` | PWA metadata and offline shell |
