@@ -165,3 +165,14 @@
 - Added `scripts/portfolio_audit.py` as a **new standard-library static audit**. It checks selected HTML semantics, IDs, local references, asset literals in JavaScript/service-worker/manifest files, selected external resource origins, project browser labels, selected public-content guardrails, and basic CSP directives.
 - Updated README usage and the status of both new files. The audit reports `overflowX=NOT_RUN`; it does not replace Lighthouse, axe-core, browser interaction tests, visual review, responsive screenshots, or actual network inspection.
 - **Gate 0 is not cleared by creating these files.** The owner must review and explicitly accept the protocol draft, and the static audit must be executed against the checked-out branch with its output recorded before claiming that baseline audit is complete.
+
+
+### Follow-up review — 2026-12-22
+
+- Added Avatar Information Technology as a separate professional-training entry in the Experience & Education timeline, in English and Arabic. The entry records the source-supported combined period (26 July–10 October 2026), 90 documented hours, and the three documented program areas. It is explicitly labeled as training, not employment.
+- Visual audit of the deployed Preview found that the Light theme was painting the same low-byte-size background image both on the fixed page canvas (`body::before`) and on the hero. Removed the duplicate global image layer and retained a clean light page canvas; the hero remains the only consumer of the selected light artwork.
+- Current Light hero artwork is 2048×1365 at approximately 12.3 KB. Its source/original is not established in this checkout. Do not upscale or replace it with an unverified archive derivative. Request the original high-quality artwork before any re-export.
+- Dark hero artwork is 1920×1281 (~94 KB), with a 960×641 mobile asset (~28.7 KB); both load in the inspected Preview.
+- Browser inspection successfully opened the protected Preview and switched both theme settings. The browser environment forced a 1920×993 viewport, so a precise 1440px desktop screenshot and a 390px mobile screenshot remain unverified. Lighthouse and axe-core were not run.
+- Site content review found the Avatar 90-hour training breakdown already in the credential details; the new timeline item makes the training visible in the experience section without duplicating it as a job.
+- Do not add further achievements, roles, awards, leadership, client work, or performance metrics until the owner identifies the exact item and supplies/approves its evidence.
