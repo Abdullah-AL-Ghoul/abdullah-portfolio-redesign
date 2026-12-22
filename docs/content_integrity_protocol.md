@@ -64,8 +64,10 @@ These decisions were communicated by the owner during this project. They are rec
 - Do not map a certificate image to a different credential merely because the image has a similar aspect ratio or provider.
 
 ### Testimonials and recommendations
-- Do not rewrite, publish, or imply permission for a recommendation/testimonial until its source link is reviewed and written publication permission is confirmed.
-- Possessing a recommendation file is not, by itself, proof of permission to publish it publicly.
+- Preserve each owner-approved testimonial as its approved version: keep the quote, author name, title, and existing language version exactly as approved.
+- Do not edit, shorten, retitle, change attribution, or translate a testimonial beyond its already approved versions without asking the owner for specific approval.
+- For any new testimonial or recommendation, require source review and explicit owner confirmation that publication is permitted before publishing.
+- Do not commit private permission evidence, messages, emails, screenshots, or contact details to the repository. Any minimal permission-status record must remain outside public repository documentation.
 
 ### Skills and project claims
 - Publish only skills supported by a concrete project, source file, dependency, implementation path, or approved credential.
