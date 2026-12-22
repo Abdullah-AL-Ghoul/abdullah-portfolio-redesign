@@ -58,6 +58,7 @@ BROWSER_ADDRESS_RE = re.compile(
     r"(.*?)</[^>]+>",
     re.I | re.S,
 )
+HOST_LABEL_RE = re.compile(r"^(?:[a-z0-9-]+\\.)+[a-z]{2,63}$", re.I)
 
 
 @dataclass
@@ -304,8 +305,9 @@ class PortfolioAudit:
             label = html.unescape(re.sub(r"<[^>]+>", "", match.group(1))).strip()
             if not label:
                 continue
-            host = label.lower().rstrip("/")
-            if host not in LIVE_PROJECT_HOSTS:
+            host = re.sub(r"^https?://", "", label.lower()).split("/", 1)[0].split(":", 1)[0].rstrip(".")
+            # Neutral text such as "Project preview" is valid; hostname-like labels must be allowlisted.
+            if HOST_LABEL_RE.fullmatch(host) and host not in LIVE_PROJECT_HOSTS:
                 self.add("FAIL", "UNAPPROVED_PROJECT_HOST_LABEL", f"Project browser label is not an approved live domain: {label}", "index.html")
 
         if EMOJI_RE.search(content):
