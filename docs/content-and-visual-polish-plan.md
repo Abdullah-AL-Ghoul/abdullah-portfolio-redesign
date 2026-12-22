@@ -13,15 +13,15 @@
 
 ## Gate 0 — Required inputs and baseline
 
-1. Read the complete `content_integrity_protocol.md`.
-2. Read and execute the supplied `portfolio_audit.py`; document its CLI, dependencies, and baseline output.
+1. Review the newly authored `docs/content_integrity_protocol.md` draft. It is not an original supplied file and must remain pending until the owner explicitly accepts it.
+2. Read and execute the newly authored `scripts/portfolio_audit.py`; document its CLI, standard-library-only dependency profile, and baseline output. This is a static source audit, not a browser test.
 3. Capture a baseline before making changes:
    - full-page screenshots: dark/light × Arabic/English × 1440px/390px;
    - light-hero screenshots at 1440px, 1920px, and 390px;
    - browser console and network log;
    - portfolio audit, Lighthouse Mobile (three runs; report median), and axe-core results.
 4. Verify the worktree/branch head is still based on the pinned base commit and that no unrelated edits are present.
-5. If the integrity protocol, audit script, or required original hero artwork is unavailable, record the blocker and do not improvise or replace it.
+5. If the owner has not accepted the protocol draft, keep content changes requiring that protocol blocked. If the genuine original hero artwork is unavailable, keep V1 blocked; do not improvise or replace it.
 
 ## Gate 1 — Content and public-claim integrity
 
@@ -90,7 +90,7 @@
 
 ### Task D2 — Unused tier and README
 - Remove only confirmed-unused `tier.expert` dictionary entries after checking all references.
-- Update `README.md` for the current static portfolio: project description, local run instructions, and the actual `portfolio_audit.py` usage discovered from the supplied script.
+- Update `README.md` for the current static portfolio: project description, local run instructions, and the CLI and limitations of the newly authored static `scripts/portfolio_audit.py`.
 - Do not document unverified commands, dependencies, or backend behavior.
 
 ## Gate 4 — Final verification and owner review
@@ -158,3 +158,12 @@
 - `portfolio_audit.py`, Lighthouse three-run median, axe-core, full mobile screenshot matrix, 390px overflow, and real-device network inspection remain NOT RUN.
 - Production promotion remains prohibited until the owner explicitly writes `نشر`.
 
+
+## Prerequisite-file resolution — 2026-12-22
+
+- The owner ran a recursive PowerShell search from the local project folder and received no results for either required filename.
+- The corresponding paths were also checked on the work branch and neither file existed there.
+- Added `docs/content_integrity_protocol.md` as a **new project-specific draft**, clearly marked as not recovered, not owner-supplied, and pending explicit owner review.
+- Added `scripts/portfolio_audit.py` as a **new standard-library static audit**. It checks selected HTML semantics, IDs, local references, asset literals in JavaScript/service-worker/manifest files, selected external resource origins, project browser labels, selected public-content guardrails, and basic CSP directives.
+- Updated README usage and the status of both new files. The audit reports `overflowX=NOT_RUN`; it does not replace Lighthouse, axe-core, browser interaction tests, visual review, responsive screenshots, or actual network inspection.
+- **Gate 0 is not cleared by creating these files.** The owner must review and explicitly accept the protocol draft, and the static audit must be executed against the checked-out branch with its output recorded before claiming that baseline audit is complete.
