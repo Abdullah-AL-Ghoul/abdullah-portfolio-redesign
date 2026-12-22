@@ -107,16 +107,16 @@
   const TYPED_PHRASES = {
     en: [
       'Front-End Developer',
-      'AI Engineering Learner',
-      'Computer Science Student',
+      'AI Automation Builder',
       'Web Interface Builder',
+      'AI-Powered Workflow Builder',
       'Lifelong Learner'
     ],
     ar: [
       'مطوّر واجهات أمامية',
-      'متعلم هندسة الذكاء الاصطناعي',
-      'طالب علوم حاسوب',
+      'أبني حلول أتمتة بالذكاء الاصطناعي',
       'أبني واجهات ويب',
+      'أبني تدفقات عمل مؤتمتة',
       'متعلم مدى الحياة'
     ]
   };
@@ -124,8 +124,8 @@
   // ============== Translations ==============
   const i18n = {
     en: {
-      'meta.title': "Abdullah AL-Ghoul · Front-End Developer & Computer Science Student",
-      'meta.desc': "Portfolio of Abdullah AL-Ghoul, Computer Science student at Al-Azhar University, focused on front-end development and learning AI engineering.",
+      'meta.title': "Abdullah Al-Ghoul · Front-End Developer & AI Automation Builder",
+      'meta.desc': "Portfolio of Abdullah Al-Ghoul, focused on front-end development and practical AI automation solutions.",
 
       'brand': 'Abdullah',
 
@@ -143,9 +143,9 @@
 
       'hero.status': 'Open to opportunities',
       'hero.title': 'Building Front-End',
-      'profile.role': 'Front-End Developer · CS Student',
+      'profile.role': 'Front-End Developer & AI Automation Builder',
       'profile.education': 'B.Sc. Computer Science · Al-Azhar University · Expected 2027',
-      'profile.focus': 'Front-End Development & AI Engineering (Learning)',
+      'profile.focus': 'Front-End Development & AI Automation',
       'hero.greet': 'Welcome to my Portfolio',
       'hero.role': 'Web Applications',
       'hero.desc': 'I build responsive front-end experiences and am learning AI engineering, with a focus on usability, clear interfaces, and practical integrations.',
@@ -580,8 +580,8 @@
     },
 
     ar: {
-      'meta.title': 'عبدالله أيمن الغول · مطوّر واجهات أمامية وطالب علوم حاسوب',
-      'meta.desc': "موقع عبدالله أيمن الغول، طالب علوم حاسوب في جامعة الأزهر، يركز على تطوير الواجهات الأمامية ويتعلم هندسة الذكاء الاصطناعي.",
+      'meta.title': 'عبدالله الغول · مطوّر واجهات أمامية وأبني حلول أتمتة بالذكاء الاصطناعي',
+      'meta.desc': "موقع عبدالله الغول، يركز على تطوير الواجهات الأمامية وبناء حلول أتمتة عملية بالذكاء الاصطناعي.",
 
       'brand': 'عبدالله',
 
@@ -599,9 +599,9 @@
 
       'hero.status': 'متاح للفرص',
       'hero.title': 'أبني واجهات ويب',
-      'profile.role': 'مطوّر واجهات أمامية · طالب علوم حاسوب',
+      'profile.role': 'مطوّر واجهات أمامية وأبني حلول أتمتة بالذكاء الاصطناعي',
       'profile.education': 'علوم الحاسوب · جامعة الأزهر · متوقع 2027',
-      'profile.focus': 'تطوير الواجهات الأمامية وتعلّم هندسة الذكاء الاصطناعي',
+      'profile.focus': 'تطوير الواجهات الأمامية وبناء حلول أتمتة بالذكاء الاصطناعي',
       'hero.greet': 'مرحبًا بك في موقعي',
       'hero.role': 'أمامية متجاوبة',
       'hero.desc': 'أطوّر واجهات أمامية متجاوبة، وأتعلّم هندسة الذكاء الاصطناعي بالتوازي، مع التركيز على سهولة الاستخدام والتكاملات العملية.',
