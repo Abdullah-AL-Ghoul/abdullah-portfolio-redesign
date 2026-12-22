@@ -58,7 +58,7 @@ BROWSER_ADDRESS_RE = re.compile(
     r"(.*?)</[^>]+>",
     re.I | re.S,
 )
-HOST_LABEL_RE = re.compile(r"^(?:[a-z0-9-]+\\.)+[a-z]{2,63}$", re.I)
+HOST_LABEL_RE = re.compile(r"^(?:[a-z0-9-]+\.)+[a-z]{2,63}$", re.I)
 
 
 @dataclass
