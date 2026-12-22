@@ -80,3 +80,7 @@ For the active improvement pass, record a new baseline and final result set, inc
 - Google SEO Starter Guide: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
 - Google Image SEO: https://developers.google.com/search/docs/appearance/google-images
 - OWASP Secure Headers: https://secure-headers-project.owasp.org/response-headers/
+
+
+## Current branch note (2026-12-22)
+This historical report does not certify the active Preview. Fresh browser checks on the active branch have verified the 16 mapped credential preview images, the zoom/fit modal behavior, and keyboard Escape/focus restoration. The requested 390×844 viewport could not be enforced by the available browser runner, and the full audit/Lighthouse/axe suite remains NOT RUN because the required audit script and browser credits are unavailable. See the current execution log in `docs/content-and-visual-polish-plan.md` for the precise evidence and blockers.

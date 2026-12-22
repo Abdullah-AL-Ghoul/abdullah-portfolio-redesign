@@ -6,7 +6,7 @@
 ## Design decisions recorded
 
 1. A dark graphite theme and a light editorial theme were designed as the two primary visual modes.
-2. The approved hero wording was retained in Arabic and English: “أبني تطبيقات ويب متكاملة” / “Building Full-Stack Web Applications”.
+2. The current owner-approved positioning for this iteration is Front-End Developer / Computer Science Student, with AI Engineering described as a learning focus. Project-specific full-stack descriptions remain limited to the relevant projects.
 3. The hero and profile layout was refined without replacing the existing portfolio with an unrelated template.
 4. The visual system uses Sora, Inter, Cairo, and JetBrains Mono as its intended font families. Their current delivery strategy is subject to the separate local-font task.
 5. The credential gallery remains a dedicated section with a show-all disclosure; duplicate credential milestones in the timeline are not required.
@@ -30,3 +30,7 @@ No current-branch screenshot matrix, Lighthouse result, axe result, browser-cons
 ## Release boundary
 
 This repository is maintained independently from the previously published portfolio. All review work must remain on the explicitly designated feature branch. Production changes require the owner's separate written authorization.
+
+
+## Current branch note (2026-12-22)
+The current feature branch uses the owner's updated professional positioning (Front-End Developer / Computer Science Student; AI Engineering is a learning focus). This supersedes the earlier hero wording above for the current Preview. The document remains a historical design record, not a QA certification.

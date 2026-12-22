@@ -123,3 +123,38 @@
 - Provide source links and written permission evidence for the three testimonials.
 - Batch 2: decide whether to remove the “Replies within 24 hours” promise; whether to supply evidence and approve Gemini/OpenAI API skill labels; whether to add Playwright + axe to GitHub Actions and a README badge; and whether to acquire a custom domain/domain email.
 - No change dependent on a pending owner decision may be published before that decision is received.
+
+
+## Execution log — 2026-12-22
+
+### Implemented on `fix/content-and-visual-polish`
+
+- Updated the independent Preview branch only; `main` and the earlier portfolio repository were not modified.
+- Removed owner-rejected content from the visible timeline/profile data, changed the expected graduation year to 2027, and hid the unsupported approximate GPA.
+- Aligned the public professional positioning with the owner's latest direction: Front-End Developer / Computer Science Student, with AI Engineering explicitly presented as learning. Full-stack wording remains only where it describes a specific project such as NEXORA, not the owner's current professional title.
+- Removed the synthetic project browser-host labels from the visible project cards and replaced Quick Topic emoji with Lucide icons.
+- Added local WOFF2 files for Sora, Inter, Cairo, and JetBrains Mono, with OFL license files; enabled `font-display: swap`, preloaded the two critical heading fonts, removed Google Fonts links, narrowed font CSP to `self`, and added local fonts to the service-worker cache.
+- Added an accessible certificate image zoom/fit toggle with Arabic and English labels, `aria-pressed`, reset-on-open, disabled state on failed image loads, Escape close, and focus restoration.
+- Updated README run/configuration guidance to reflect the isolated Vercel project and static-site behavior.
+- The handoff document targeted for removal is absent from the current branch tree. The historical audit documents contain no preview share tokens or deployment identifiers; their historical status is explicit.
+
+### Verification evidence collected
+
+- Latest known Preview deployment for commit `d49e35b782621f0d578b5fb1aa035b52e1f3fcc6` reached Vercel state `READY`; the page returned HTTP 200.
+- English public metadata and page title now identify Front-End Developer; the old Full-Stack Developer owner-title wording is absent from the fetched HTML. Graduation year 2027 is present and the approximate GPA is absent.
+- The public page has 16 distinct certificate preview buttons, each mapped to one of the 16 supplied WebP assets. All 16 assets loaded successfully in the browser check; dimensions range from 1060–1500px on the long edge. No genuine failed image loads were detected; four collapsed/lazy project thumbnails were incomplete until requested.
+- Certificate modal test: the Google Crash Course on Python image loaded at 1500×1159; zoom displayed its intrinsic 1500×1159 dimensions, fit mode restored the modal layout, Escape closed the dialog, and focus returned to the exact invoking preview button.
+- Arabic certificate modal test: the Advanced HTML portrait image loaded at 1060×1500; Arabic labels and RTL dialog direction were present; zoom toggled and Escape restored focus.
+- English font check: Sora and Inter loaded; Arabic font check: Cairo loaded. Google Fonts origins were absent from fetched HTML and the browser resource report. The only non-same-origin browser resource observed was `https://vercel.live`, injected by the Preview environment.
+- The browser tool did not honor the requested 390×844 viewport and reported 1920px; Browser Use also returned an insufficient-credits error. Therefore mobile-width layout verification is NOT RUN, not PASS.
+
+### Remaining blockers / not run
+
+- `content_integrity_protocol.md` and `portfolio_audit.py` are not present in the repository or the retrieved Library results. Gate 0 remains BLOCKED until the owner supplies them; no unsupported claims or unapproved testimonial edits were made.
+- The genuine original hero artwork is not present in the available working files. V1 remains BLOCKED; no upscale, generated replacement, or substitute was used.
+- The Google AI Professional Certificate top-level card currently points to a 360×240 image. Other top-level certificate images are at least 848px on their long edge. The supplied 16 high-resolution WebP files are source-mapped course credential renders, not a replacement for the Google AI Professional Certificate. Request its matching high-resolution original/PDF before changing that card.
+- Four HP LIFE dates remain source-read but await owner confirmation before changing public copy.
+- Recommendation source links and written publication permissions are still awaited.
+- `portfolio_audit.py`, Lighthouse three-run median, axe-core, full mobile screenshot matrix, 390px overflow, and real-device network inspection remain NOT RUN.
+- Production promotion remains prohibited until the owner explicitly writes `نشر`.
+
