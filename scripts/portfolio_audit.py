@@ -343,7 +343,7 @@ class PortfolioAudit:
 
     def audit_literal_assets(self) -> None:
         """Check quoted asset paths used by JavaScript, the service worker, and the manifest."""
-        asset_pattern = re.compile(r"""["']((?:\\./)?assets/[^"']+)["']""")
+        asset_pattern = re.compile(r"""["']((?:\./)?assets/[^"']+)["']""")
         image_suffixes = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".avif"}
         for name in ("script.js", "sw.js", "manifest.webmanifest"):
             source = self.root / name
