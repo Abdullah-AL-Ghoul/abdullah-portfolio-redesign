@@ -56,8 +56,8 @@ CSS_URL_RE = re.compile(r"""url\(\s*(['"]?)(.*?)\1\s*\)""", re.I | re.S)
 BROWSER_ADDRESS_RE = re.compile(
     r"""<[^>]*class\s*=\s*['"][^'"]*\bbrowser-address\b[^'"]*['"][^>]*>"""
     r"(.*?)</[^>]+>",
-    r"(.*?)</[^>]+>",
     re.I | re.S,
+)
 )
 
 
