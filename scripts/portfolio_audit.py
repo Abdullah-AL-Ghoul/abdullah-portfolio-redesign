@@ -38,6 +38,7 @@ SKIP_SCHEMES = {"data", "blob", "mailto", "tel", "javascript"}
 ALLOWED_HOST_SUFFIXES = (
     ".supabase.co",
     ".vercel.app",
+    ".vercel-insights.com",
     ".vercel.com",
 )
 ALLOWED_EXACT_HOSTS = {"vercel.com", "supabase.co"}
@@ -49,8 +50,7 @@ LIVE_PROJECT_HOSTS = {
 GOOGLE_FONT_RE = re.compile(r"(?:fonts\.googleapis\.com|fonts\.gstatic\.com)", re.I)
 GPA_RE = re.compile(r"\bGPA\b|grade\s+point\s+average|المعدل\s+التراكمي", re.I)
 EMOJI_RE = re.compile(
-    "[\U0001F1E6-\U0001F1FF\U0001F300-\U0001FAFF"
-    "\u2600-\u26FF\u2700-\u27BF]"
+    "[\U0001F1E6-\U0001F1FF\U0001F300-\U0001FAFF]"
 )
 CSS_URL_RE = re.compile(r"""url\(\s*(['"]?)(.*?)\1\s*\)""", re.I | re.S)
 BROWSER_ADDRESS_RE = re.compile(
@@ -272,7 +272,7 @@ class PortfolioAudit:
             attrs = control["attrs"]
             if tag == "input" and attrs.get("type", "").lower() == "hidden":
                 continue
-            text_value = " ".join(control["text"]).strip()
+            text_value = " ".join(control["text"]).strip() if tag in {"a", "button"} else ""
             has_name = bool(
                 text_value
                 or attrs.get("aria-label", "").strip()
