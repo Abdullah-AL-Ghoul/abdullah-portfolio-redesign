@@ -52,9 +52,10 @@ EMOJI_RE = re.compile(
     "[\U0001F1E6-\U0001F1FF\U0001F300-\U0001FAFF"
     "\u2600-\u26FF\u2700-\u27BF]"
 )
-CSS_URL_RE = re.compile(r"url\(\s*(['\\"]?)(.*?)\1\s*\)", re.I | re.S)
+CSS_URL_RE = re.compile(r"""url\(\s*(['"]?)(.*?)\1\s*\)""", re.I | re.S)
 BROWSER_ADDRESS_RE = re.compile(
-    r"<[^>]*class\s*=\s*['\\"][^'\\"]*\bbrowser-address\b[^'\\"]*['\\"][^>]*>"
+    r"""<[^>]*class\s*=\s*['"][^'"]*\bbrowser-address\b[^'"]*['"][^>]*>"""
+    r"(.*?)</[^>]+>",
     r"(.*?)</[^>]+>",
     re.I | re.S,
 )
