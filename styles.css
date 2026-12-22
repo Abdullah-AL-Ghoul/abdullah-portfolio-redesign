@@ -2421,9 +2421,11 @@ body::before {
     #0d0f16;
 }
 :root[data-theme="light"] body::before {
+  /* Keep the page canvas clean; the light artwork belongs to the hero only. */
   background:
-    radial-gradient(ellipse at 12% 12%, rgba(255,255,255,.06), transparent 36%),
-    url("assets/portfolio-light-background.webp") center top / cover no-repeat;
+    radial-gradient(ellipse at 12% 12%, rgba(255,255,255,.48), transparent 36%),
+    radial-gradient(ellipse at 88% 82%, rgba(124,58,237,.045), transparent 38%),
+    #f7f8fc;
 }
 #navbar {
   transition: opacity .28s var(--ease-out), transform .28s var(--ease-out);
