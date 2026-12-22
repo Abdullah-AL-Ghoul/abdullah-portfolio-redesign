@@ -106,17 +106,17 @@
   // Phrases the hero rotating-typed animation cycles through, per language.
   const TYPED_PHRASES = {
     en: [
-      'Full-Stack Web Developer',
-      'Network & Infrastructure',
-      'AI Enthusiast',
-      'Cybersecurity Curious',
+      'Front-End Developer',
+      'AI Engineering Learner',
+      'Computer Science Student',
+      'Web Interface Builder',
       'Lifelong Learner'
     ],
     ar: [
-      'مطوّر ويب متكامل',
-      'شبكات وبنية تحتية',
-      'شغوف بالذكاء الاصطناعي',
-      'مهتم بالأمن السيبراني',
+      'مطوّر واجهات أمامية',
+      'متعلم هندسة الذكاء الاصطناعي',
+      'طالب علوم حاسوب',
+      'أبني واجهات ويب',
       'متعلم مدى الحياة'
     ]
   };
@@ -124,8 +124,8 @@
   // ============== Translations ==============
   const i18n = {
     en: {
-      'meta.title': "Abdullah AL-Ghoul · Full-Stack Developer & Computer Science Student",
-      'meta.desc': "Portfolio of Abdullah AL-Ghoul, Computer Science student at Al-Azhar University, focused on front-end engineering, full-stack development, and practical AI integrations.",
+      'meta.title': "Abdullah AL-Ghoul · Front-End Developer & Computer Science Student",
+      'meta.desc': "Portfolio of Abdullah AL-Ghoul, Computer Science student at Al-Azhar University, focused on front-end development and learning AI engineering.",
 
       'brand': 'Abdullah',
 
@@ -142,13 +142,13 @@
       'nav.lang': 'Switch language',
 
       'hero.status': 'Open to opportunities',
-      'hero.title': 'Building Full-Stack',
-      'profile.role': 'Full-Stack Developer · CS Student',
+      'hero.title': 'Building Front-End',
+      'profile.role': 'Front-End Developer · CS Student',
       'profile.education': 'B.Sc. Computer Science · Al-Azhar University · Expected 2027',
-      'profile.focus': 'Web Engineering & AI Integrations',
+      'profile.focus': 'Front-End Development & AI Engineering (Learning)',
       'hero.greet': 'Welcome to my Portfolio',
       'hero.role': 'Web Applications',
-      'hero.desc': 'I build practical web applications, responsive interfaces, and reliable integrations — combining thoughtful frontend experiences with dependable application services and AI capabilities where they add real value.',
+      'hero.desc': 'I build responsive front-end experiences and am learning AI engineering, with a focus on usability, clear interfaces, and practical integrations.',
       'hero.cta1': 'View my projects',
       'hero.cta2': 'Get in touch',
       'hero.cta3': 'Download CV',
@@ -230,7 +230,7 @@
       'about.eyebrow': '// About',
       'about.title': 'A little about me',
       'about.p1': "I'm a Computer Science student at Al-Azhar University, focused on building thoughtful web experiences. I enjoy turning ideas into practical products, learning how software systems fit together, and solving real technical problems.",
-      'about.p2': "I'm strengthening my front-end foundations while exploring AI engineering in parallel. My next step is expanding into backend development and full-stack systems, with an emphasis on usability, clear architecture, and reliable integrations.",
+      'about.p2': "I'm focused on front-end development while learning AI engineering in parallel, with an emphasis on responsive interfaces, usability, and practical integrations.",
       'about.p3': 'My long-term goal is to become a highly skilled Software Engineer with strong foundations in networking, cybersecurity, and modern software development practices.',
       'about.edu': 'Education',
       'about.school': 'B.Sc. Computer Science · Al-Azhar University',
@@ -241,7 +241,7 @@
       'about.ar': 'Arabic — Native',
       'about.en': 'English — Upper-intermediate (B2)',
       'about.focus': 'Current Focus',
-      'about.focusv': 'Frontend Engineering · Full-Stack Development · AI Engineering',
+      'about.focusv': 'Front-End Development · AI Engineering (Learning)',
       'about.s1': 'Problem Solving',
       'about.s2': 'Teamwork',
       'about.s3': 'Communication',
@@ -580,8 +580,8 @@
     },
 
     ar: {
-      'meta.title': 'عبدالله أيمن الغول · مطوّر Full-Stack وطالب علوم حاسوب',
-      'meta.desc': "موقع عبدالله أيمن الغول، طالب علوم حاسوب في جامعة الأزهر، مهتم بهندسة الواجهات وتطوير Full-Stack وتكاملات الذكاء الاصطناعي العملية.",
+      'meta.title': 'عبدالله أيمن الغول · مطوّر واجهات أمامية وطالب علوم حاسوب',
+      'meta.desc': "موقع عبدالله أيمن الغول، طالب علوم حاسوب في جامعة الأزهر، يركز على تطوير الواجهات الأمامية ويتعلم هندسة الذكاء الاصطناعي.",
 
       'brand': 'عبدالله',
 
@@ -598,13 +598,13 @@
       'nav.lang': 'تبديل اللغة',
 
       'hero.status': 'متاح للفرص',
-      'hero.title': 'أبني تطبيقات ويب',
-      'profile.role': 'مطوّر Full-Stack · طالب علوم حاسوب',
+      'hero.title': 'أبني واجهات ويب',
+      'profile.role': 'مطوّر واجهات أمامية · طالب علوم حاسوب',
       'profile.education': 'علوم الحاسوب · جامعة الأزهر · متوقع 2027',
-      'profile.focus': 'هندسة الويب وتكاملات الذكاء الاصطناعي',
+      'profile.focus': 'تطوير الواجهات الأمامية وتعلّم هندسة الذكاء الاصطناعي',
       'hero.greet': 'مرحبًا بك في موقعي',
-      'hero.role': 'متكاملة',
-      'hero.desc': 'أبني تطبيقات ويب عملية وواجهات متجاوبة وتكاملات موثوقة، مع التركيز على تجربة المستخدم وجودة البرمجيات ودمج الذكاء الاصطناعي عندما يضيف قيمة حقيقية.',
+      'hero.role': 'أمامية متجاوبة',
+      'hero.desc': 'أطوّر واجهات أمامية متجاوبة، وأتعلّم هندسة الذكاء الاصطناعي بالتوازي، مع التركيز على سهولة الاستخدام والتكاملات العملية.',
       'hero.cta1': 'استعرض مشاريعي',
       'hero.cta2': 'تواصل معي',
       'hero.cta3': 'تحميل السيرة',
@@ -686,7 +686,7 @@
       'about.eyebrow': '# نبذة',
       'about.title': 'نبذة عني',
       'about.p1': 'أنا طالب علوم حاسوب في جامعة الأزهر، أركز على بناء تجارب ويب عملية ومدروسة. أستمتع بتحويل الأفكار إلى منتجات قابلة للاستخدام، وفهم ترابط الأنظمة البرمجية، وحل المشكلات التقنية.',
-      'about.p2': 'أعمل حاليًا على تقوية أساسياتي في تطوير الواجهات الأمامية بالتوازي مع تعلّم هندسة الذكاء الاصطناعي. وخطوتي التالية هي التوسع في تطوير الواجهات الخلفية وبناء أنظمة Full-Stack مع الاهتمام بسهولة الاستخدام ووضوح البنية وموثوقية التكاملات.',
+      'about.p2': 'أركز حاليًا على تطوير الواجهات الأمامية، وأتعلّم هندسة الذكاء الاصطناعي بالتوازي، مع الاهتمام بالواجهات المتجاوبة وسهولة الاستخدام والتكاملات العملية.',
       'about.p3': 'هدفي على المدى البعيد أن أصبح مهندس برمجيات متمكنًا بأساسيات قوية في الشبكات والأمن السيبراني وممارسات تطوير البرمجيات الحديثة.',
       'about.edu': 'التعليم',
       'about.school': 'بكالوريوس علوم الحاسوب · جامعة الأزهر',
@@ -697,7 +697,7 @@
       'about.ar': 'العربية — لغة أم',
       'about.en': 'الإنجليزية — فوق المتوسط (B2)',
       'about.focus': 'التركيز الحالي',
-      'about.focusv': 'هندسة الواجهات · تطوير Full-Stack · هندسة الذكاء الاصطناعي',
+      'about.focusv': 'تطوير الواجهات الأمامية · تعلّم هندسة الذكاء الاصطناعي',
       'about.s1': 'حل المشكلات',
       'about.s2': 'العمل الجماعي',
       'about.s3': 'التواصل',
