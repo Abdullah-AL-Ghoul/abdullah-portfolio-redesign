@@ -46,19 +46,18 @@ LIVE_PROJECT_HOSTS = {
     "al-azher-it-hub.vercel.app",
     "abdullah-portfolio-redesign.vercel.app",
 }
-GOOGLE_FONT_RE = re.compile(r"(?:fonts\\.googleapis\\.com|fonts\\.gstatic\\.com)", re.I)
-GPA_RE = re.compile(r"\\bGPA\\b|grade\\s+point\\s+average|المعدل\\s+التراكمي", re.I)
+GOOGLE_FONT_RE = re.compile(r"(?:fonts\.googleapis\.com|fonts\.gstatic\.com)", re.I)
+GPA_RE = re.compile(r"\bGPA\b|grade\s+point\s+average|المعدل\s+التراكمي", re.I)
 EMOJI_RE = re.compile(
-    "[\\U0001F1E6-\\U0001F1FF\\U0001F300-\\U0001FAFF"
-    "\\u2600-\\u26FF\\u2700-\\u27BF]"
+    "[\U0001F1E6-\U0001F1FF\U0001F300-\U0001FAFF"
+    "\u2600-\u26FF\u2700-\u27BF]"
 )
-CSS_URL_RE = re.compile(r"url\\(\\s*(['\\\"]?)(.*?)\\1\\s*\\)", re.I | re.S)
+CSS_URL_RE = re.compile(r"url\(\s*(['\\"]?)(.*?)\1\s*\)", re.I | re.S)
 BROWSER_ADDRESS_RE = re.compile(
-    r"<[^>]*class\\s*=\\s*['\\\"][^'\\\"]*\\bbrowser-address\\b[^'\\\"]*['\\\"][^>]*>"
+    r"<[^>]*class\s*=\s*['\\"][^'\\"]*\bbrowser-address\b[^'\\"]*['\\"][^>]*>"
     r"(.*?)</[^>]+>",
     re.I | re.S,
 )
-DOMAIN_RE = re.compile(r"^(?:[a-z0-9-]+\\.)+[a-z]{2,}$", re.I)
 
 
 @dataclass
@@ -216,7 +215,7 @@ class PortfolioAudit:
             return None
         path = Path(path_text)
         if path.is_absolute():
-            candidate = self.root / path_text.lstrip("/\\\\")
+            candidate = self.root / path_text.lstrip("/\\")
         else:
             candidate = source_file.parent / path
         try:
@@ -257,7 +256,7 @@ class PortfolioAudit:
         except Exception as exc:  # HTMLParser is permissive; report parser errors rather than hiding them.
             self.add("FAIL", "HTML_PARSE", f"Could not parse index.html: {exc}", "index.html")
 
-        self.metrics["imageCount"] = len(re.findall(r"<img\\b", content, re.I))
+        self.metrics["imageCount"] = len(re.findall(r"<img\b", content, re.I))
 
         for location in parser.image_alt_errors:
             self.add("FAIL", "IMAGE_ALT_MISSING", "Image element has no alt attribute.", location)
@@ -342,6 +341,29 @@ class PortfolioAudit:
             elif not parts.scheme:
                 self.check_local_ref(raw_url, css_path, "styles.css url()")
 
+    def audit_literal_assets(self) -> None:
+        """Check quoted asset paths used by JavaScript, the service worker, and the manifest."""
+        asset_pattern = re.compile(r"""["']((?:\\./)?assets/[^"']+)["']""")
+        image_suffixes = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".avif"}
+        for name in ("script.js", "sw.js", "manifest.webmanifest"):
+            source = self.root / name
+            if not source.is_file():
+                continue
+            source_text = source.read_text(encoding="utf-8", errors="replace")
+            seen: set[str] = set()
+            for match in asset_pattern.finditer(source_text):
+                asset = match.group(1)
+                if asset in seen:
+                    continue
+                seen.add(asset)
+                suffix = Path(urlsplit(asset).path).suffix.lower()
+                self.check_local_ref(
+                    asset,
+                    source,
+                    f"{name} asset literal",
+                    is_image=suffix in image_suffixes,
+                )
+
     def audit_security_headers(self) -> None:
         config_path = self.root / "vercel.json"
         if not config_path.is_file():
@@ -361,9 +383,9 @@ class PortfolioAudit:
             self.add("WARN", "CSP_NOT_FOUND", "No Content-Security-Policy header was found in vercel.json.", "vercel.json")
             return
         csp = " ".join(csp_values)
-        if not re.search(r"(?:^|;)\\s*script-src\\s+'self'(?:\\s|;|$)", csp):
+        if not re.search(r"(?:^|;)\s*script-src\s+'self'(?:\s|;|$)", csp):
             self.add("FAIL", "CSP_SCRIPT_SRC", "CSP must include script-src 'self'.", "vercel.json")
-        if not re.search(r"(?:^|;)\\s*font-src\\s+'self'(?:\\s|;|$)", csp):
+        if not re.search(r"(?:^|;)\s*font-src\s+'self'(?:\s|;|$)", csp):
             self.add("FAIL", "CSP_FONT_SRC", "CSP must include font-src 'self'.", "vercel.json")
 
     def run(self) -> dict[str, Any]:
@@ -374,6 +396,7 @@ class PortfolioAudit:
 
         html_result = self.audit_html(self.root / "index.html")
         self.audit_css(self.root / "styles.css")
+        self.audit_literal_assets()
         self.audit_security_headers()
 
         for name in ("index.html", "styles.css", "sw.js", "vercel.json"):
