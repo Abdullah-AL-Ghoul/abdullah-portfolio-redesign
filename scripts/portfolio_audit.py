@@ -58,7 +58,6 @@ BROWSER_ADDRESS_RE = re.compile(
     r"(.*?)</[^>]+>",
     re.I | re.S,
 )
-)
 
 
 @dataclass
