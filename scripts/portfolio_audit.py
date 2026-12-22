@@ -230,6 +230,15 @@ class PortfolioAudit:
         parts = urlsplit(raw_path)
         if parts.scheme.lower() in SKIP_SCHEMES or parts.scheme or not parts.path:
             return
+        # Vercel serverless routes are implemented as api/<route>.js files,
+        # while their public URL intentionally omits the .js extension.
+        normalized_path = parts.path.lstrip("/")
+        if normalized_path.startswith("api/"):
+            route_path = normalized_path[len("api/"):]
+            function_file = self.root / "api" / (route_path + ".js")
+            if function_file.is_file():
+                return
+
         target = self.resolve_local(parts.path, source_file)
         if target is None or not (target.is_file() or target.is_dir()):
             code = "BROKEN_IMAGE" if is_image else "BROKEN_LOCAL_REF"
